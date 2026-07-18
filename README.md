@@ -25,6 +25,14 @@ Every result is validated with the **walk test**: an agent with no memory must o
 
 **Claude Code:** copy this folder to `~/.claude/skills/icm-architect/` (or `.claude/skills/icm-architect/` inside a project), then ask Claude to "ICM this" / "structure this for agents" / "build me a workspace for X".
 
+**Hermes Agent:** install the packaged Hermes skill directly from GitHub:
+
+```bash
+hermes skills install mgubuan/icm-architect/skills/icm-architect
+```
+
+Then invoke it with `/icm-architect` or ask Hermes to structure a workflow, repository, or knowledge base for agents. To maintain the repository checkout as a shared external skill directory instead, add its `skills/` folder to `skills.external_dirs` in `~/.hermes/config.yaml`.
+
 **Claude apps:** upload `icm-architect.skill` (build it with the skill-creator packager, or zip this folder's contents) via Settings → Capabilities.
 
 ## Layout
